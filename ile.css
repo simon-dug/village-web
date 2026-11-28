@@ -39,6 +39,9 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #dcecef; col
 #fiche-pnj .f-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
 #fiche-pnj .bouton { font-size: 13px; padding: 6px 10px; }
 #fiche-pnj .f-verdict { font-weight: 600; margin-top: 2px; }
+/* Fiche du Comptable (2026-11-28) : listes par étape, défilantes si elles sont longues. */
+#fiche-pnj .f-sous-titre { font-weight: 600; font-size: 13px; margin-top: 10px; }
+#fiche-pnj .f-liste { margin: 2px 0 0; padding-left: 18px; font-size: 13px; max-height: 140px; overflow-y: auto; }
 #fiche-pnj .f-verdict.alerte { color: #8a2a20; }
 #fiche-pnj .f-avis { max-height: 42vh; overflow: auto; white-space: pre-wrap; margin-top: 6px; padding: 8px 10px; border-radius: 8px; background: #f6f1e7; font-size: 12.5px; }
 #fiche-pnj .f-travail { color: #6b4a00; }
