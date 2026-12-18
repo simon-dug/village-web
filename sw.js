@@ -8,7 +8,7 @@
 // Un partage en transit est gardé à part (cache « partage »), effacé dès qu'il est repris.
 // VERSION est remplacée à la construction par une empreinte des fichiers publiés : à chaque
 // publication, un nouveau cache est créé et les anciens sont effacés.
-const VERSION = '2feceaf3592a';
+const VERSION = '0d033f59d8f4';
 const CACHE = 'ile-fichiers-' + VERSION;
 
 self.addEventListener('install', () => self.skipWaiting());
